@@ -1,1 +1,0 @@
-[A Multiagent Approach to Q-Learning for Daily Stock Trading](https://github.com/akarazeev/papernotes/blob/master/notes/qlearning-for-stocktrading.md)
